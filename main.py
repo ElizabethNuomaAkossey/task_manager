@@ -114,7 +114,7 @@ elif (age >= 18) or (average == 10):
 
 # Triangle
 # Ask user to input the length of the 3 sides of a triangle
-x = float(input("Enter the first side: "))
+"""x = float(input("Enter the first side: "))
 y = float(input("Enter the second side: "))
 z = float(input("Enter the third side: "))
 
@@ -125,3 +125,88 @@ elif x==y or y == z or x==z:
     print("not equal")
 elif x != y and y!= z:
     print("Triangle is Scalene")
+"""
+
+
+# For loop
+"""
+file = open("tasks.txt","r")
+tasks = (file.read().split("\n"))
+
+for task in tasks:
+    print(f"{tasks.index(task)}. {task}")
+"""
+
+# use loop to calculate the sum of the numbers below
+
+"""numbers =[10,5,20,8,15]
+total = 0
+
+for n in numbers:
+    total +=n
+    print(total)"""
+
+# open email file
+"""email_file = open("emails.txt", "r")
+emails = email_file.read().split("\n")
+print(emails)
+# names = []
+
+for email in emails:
+    name = email.split('@')[0]  
+    print(name)
+    # names.append(name)
+    # print(name)
+# print(names)"""
+
+# Functions
+# function to register user
+"""def register_user(name, email, password):
+    # check if user does not already exist
+    # Hash user password
+    # validate inputs
+    # check if user is not a robot
+    # return response
+    # print("Ama is a girl")
+    return "User registered successfully!"
+
+# calling the register user funtion
+response = register_user("Ama", "eliza@example.com",12345)
+print(response)"""
+
+# define a function to add a task
+"""def add_task():
+    # save the task to a databse
+    task = input("what tasks do you want to perform today: ")
+    # returnd response
+    return task"""
+
+# function to output tasks
+"""def show_task():
+    # get all tasks from database
+    tasks = []
+    task = input("Enter your task: ")
+    tasks.append(task)
+    print(tasks)
+    return tasks
+
+show_task()"""
+
+# funtion to edit task
+
+import add
+import show
+import update
+import delete
+
+add_task_response = add.add_task("sleep")
+print(add_task_response)
+
+show_tasks_response = show.show_task()
+print(show_tasks_response)
+
+update_task_response = update.update_task("sleep", "wake up")
+print(update_task_response)
+
+delete_task_response = delete.delete_task("wake up")
+print(delete_task_response)
