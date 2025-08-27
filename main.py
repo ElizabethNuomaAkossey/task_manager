@@ -211,8 +211,17 @@ print(update_task_response)
 delete_task_response = delete.delete_task("wake up")
 print(delete_task_response)"""
 
-from oop import Chat
+# Importing modules
 
-chat_with_abena = Chat()
+import tkinter as tk
+import ui
 
-print(chat_with_abena)
+
+app = tk.Tk()
+# title
+app.title("Task Manager")
+app.geometry("720x480")
+
+ui.show_all_tasks_frame(app)
+
+app.mainloop()
